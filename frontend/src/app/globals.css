@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@keyframes tilePop {
+  0% {
+    transform: scale(0.84) rotateX(25deg);
+    opacity: 0.4;
+  }
+  65% {
+    transform: scale(1.06);
+  }
+  100% {
+    transform: scale(1) rotateX(0deg);
+    opacity: 1;
+  }
+}
+
+.animate-tile-pop {
+  animation: tilePop 0.28s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
