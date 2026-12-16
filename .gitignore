@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.next/
+.env
+.env.*
+*.log
+*.tsbuildinfo
+next-env.d.ts
+backend/test/*.js
+backend/test/*.js.map
+backend/test/*.d.ts
